@@ -1,3 +1,17 @@
+- id: icml27
+  title: ICML
+  year: 2027
+  full_name: International Conference on Machine Learning
+  link: https://icml.cc/Conferences/2027
+  abstract_deadline: '2027-01-14 23:59:59'
+  deadline: '2027-01-22 23:59:59'
+  timezone: AoE
+  place: Rio de Janeiro, Brazil
+  date: July 31 - August 6, 2027
+  start: 2027-07-31
+  end: 2027-08-06
+  sub: AI
+
 - id: fccm27
   title: FCCM
   year: 2027

@@ -1,34 +1,4 @@
 
-- id: isca27
-  title: ISCA
-  year: 2027
-  full_name: International Symposium on Computer Architecture
-  link: https://iscaconf.org/isca2027/
-  abstract_deadline: '2026-11-09 23:59:59'
-  deadline: '2026-11-16 23:59:59'
-  timezone: Etc/GMT+12
-  place: Atlanta, GA, USA
-  date: June 5-9, 2027
-  start: 2027-06-05
-  end: 2027-06-09
-  sub: CA
-
-
-- id: cvpr27
-  title: CVPR
-  year: 2027
-  full_name: IEEE/CVF Conference on Computer Vision and Pattern Recognition
-  link: https://cvpr.thecvf.com/Conferences/2027
-  abstract_deadline: '2026-11-10 23:59:59'
-  deadline: '2026-11-16 23:59:59'
-  timezone: Etc/GMT+12
-  place: Seattle, WA, USA
-  date: June 20-25, 2027
-  start: 2027-06-20
-  end: 2027-06-25
-  sub: AI
-
-
 - id: dac27
   title: DAC
   year: 2027
@@ -73,6 +43,21 @@
   start: 2027-05-09
   end: 2027-05-12
   sub: FPGA
+
+
+- id: icml27
+  title: ICML
+  year: 2027
+  full_name: International Conference on Machine Learning
+  link: https://icml.cc/Conferences/2027
+  abstract_deadline: '2027-01-14 23:59:59'
+  deadline: '2027-01-22 23:59:59'
+  timezone: Etc/GMT+12
+  place: Rio de Janeiro, Brazil
+  date: July 31 - August 6, 2027
+  start: 2027-07-31
+  end: 2027-08-06
+  sub: AI
 
 
 - id: vlsi27
@@ -754,4 +739,34 @@
   start: 2027-06-21
   end: 2027-06-25
   sub: SYS
+
+
+- id: isca27
+  title: ISCA
+  year: 2027
+  full_name: International Symposium on Computer Architecture
+  link: https://iscaconf.org/isca2027/
+  abstract_deadline: '2026-11-09 23:59:59'
+  deadline: '2026-11-16 23:59:59'
+  timezone: Etc/GMT+12
+  place: Atlanta, GA, USA
+  date: June 5-9, 2027
+  start: 2027-06-05
+  end: 2027-06-09
+  sub: CA
+
+
+- id: cvpr27
+  title: CVPR
+  year: 2027
+  full_name: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+  link: https://cvpr.thecvf.com/Conferences/2027
+  abstract_deadline: '2026-11-10 23:59:59'
+  deadline: '2026-11-16 23:59:59'
+  timezone: Etc/GMT+12
+  place: Seattle, WA, USA
+  date: June 20-25, 2027
+  start: 2027-06-20
+  end: 2027-06-25
+  sub: AI
 
