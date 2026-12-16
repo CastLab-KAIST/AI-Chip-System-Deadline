@@ -1,3 +1,32 @@
+- id: esserc27
+  title: ESSERC
+  year: 2027
+  full_name: IEEE European Solid-State Electronics Research Conference
+  link: https://www.esserc2027.org/
+  abstract_deadline: null
+  deadline: '2027-04-02 23:59:59'
+  timezone: UTC-5
+  place: Helsinki, Finland
+  date: September 6-9, 2027
+  start: 2027-09-06
+  end: 2027-09-09
+  sub: CR
+  note: Deadline time/timezone not yet stated on the official site; shown as 23:59 UTC-5 following previous years. More info <a href='https://www.esserc2027.org/papers'>here</a>.
+
+- id: esserc26
+  title: ESSERC
+  year: 2026
+  full_name: IEEE European Solid-State Electronics Research Conference
+  link: https://www.esserc2026.org/
+  abstract_deadline: null
+  deadline: '2026-04-10 23:59:59'
+  timezone: UTC-5
+  place: Palma de Mallorca, Spain
+  date: September 7-10, 2026
+  start: 2026-09-07
+  end: 2026-09-10
+  sub: CR
+
 - id: icml27
   title: ICML
   year: 2027
