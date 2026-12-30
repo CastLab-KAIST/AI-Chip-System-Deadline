@@ -62,6 +62,23 @@
     UTC-5 following previous years. More info <a href='https://www.esserc2027.org/papers'>here</a>.
 
 
+- id: emnlp27
+  title: EMNLP
+  year: 2027
+  full_name: Conference on Empirical Methods in Natural Language Processing
+  link: https://2027.emnlp.org/
+  abstract_deadline: null
+  deadline: '2027-04-05 23:59:59'
+  timezone: Etc/GMT+12
+  place: "Barcel\xF3 Maya Riviera, Mexico"
+  date: November 2-7, 2027
+  start: 2027-11-02
+  end: 2027-11-07
+  sub: AI
+  note: Deadline is the ARR submission deadline; the official site gives only the
+    date, shown here as AoE. Commitment deadline TBA.
+
+
 - id: neurips24
   title: NeurIPS
   year: 2024
